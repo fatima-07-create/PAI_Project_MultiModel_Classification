@@ -1,0 +1,8 @@
+Model,Scaled Features,Train Accuracy,Test Accuracy,Precision,Recall,F1-Score,Fit Time (s)
+Logistic Regression (Unscaled),No,0.9992,0.9986,0.9986,0.9986,0.9986,35.114
+Logistic Regression (Scaled),Yes,1.0,0.9999,0.9999,0.9999,0.9999,0.731
+"KNN (k=3, Scaled)",Yes,1.0,0.9999,0.9999,0.9999,0.9999,0.061
+"KNN (k=7, Scaled)",Yes,1.0,0.9999,0.9999,0.9999,0.9999,0.031
+Decision Tree (Unconstrained),No,1.0,0.9999,0.9999,0.9999,0.9999,0.319
+Decision Tree (max_depth=8),No,1.0,0.9999,0.9999,0.9999,0.9999,0.286
+Random Forest (100 Trees),No,1.0,0.9999,0.9999,0.9999,0.9999,1.093
